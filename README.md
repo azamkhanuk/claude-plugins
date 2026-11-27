@@ -26,14 +26,14 @@ Or from inside a session:
 
 ### On the GitHub Copilot command line
 
-From its release 0.22.0, context-central installs from this marketplace on the Copilot command line too:
+From its release 0.22.0, context-central installs from this marketplace on the Copilot command line too, where it was run on Copilot 1.0.116:
 
 ```sh
 copilot plugin marketplace add azamkhanuk/claude-plugins
 copilot plugin install context-central@azamkhanuk
 ```
 
-Then, once, add to `~/.copilot/settings.json`, so that a release reaches you by itself:
+The first command writes the marketplace into `~/.copilot/settings.json`. Give that entry `"autoUpdate": true`, once, so that it reads as below and a release reaches you by itself, as a session starts in a folder you have trusted:
 
 ```json
 {
@@ -65,15 +65,22 @@ claude plugin update context-central@azamkhanuk
 
 Auto-update is off by default for a marketplace you add yourself. To turn it on, open `/plugin`, go to Marketplaces, choose `azamkhanuk` and enable auto-update.
 
-On Copilot, `copilot plugin update context-central@azamkhanuk` fetches a release by hand, and the entry above in your own settings turns auto-update on. Copilot takes any change of a plugin's files as an update, whatever its version, so this marketplace names context-central's `release` branch, which only a release moves.
+On Copilot, `copilot plugin update context-central@azamkhanuk` fetches a release by hand, and `"autoUpdate": true` on the marketplace's entry in your own settings, as above, turns auto-update on. Copilot takes any change of a plugin's files as an update, whatever its version, so this marketplace names context-central's `release` branch, which only a release moves.
 
 ## Remove
 
-Uninstall a plugin by its name. Removing the marketplace uninstalls every plugin you installed from it.
+Uninstall a plugin by its name. On Claude Code, removing the marketplace uninstalls every plugin you installed from it.
 
 ```sh
 claude plugin uninstall context-central@azamkhanuk
 claude plugin marketplace remove azamkhanuk
+```
+
+On Copilot:
+
+```sh
+copilot plugin uninstall context-central@azamkhanuk
+copilot plugin marketplace remove azamkhanuk
 ```
 
 ## Licence
