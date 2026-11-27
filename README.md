@@ -1,6 +1,6 @@
 # claude-plugins
 
-The Claude Code plugins of Azam Khan, as one marketplace called `azamkhanuk`.
+The plugins of Azam Khan, as one marketplace called `azamkhanuk`. Both are for Claude Code, and context-central installs on the GitHub Copilot command line as well.
 
 ## Install
 
@@ -24,6 +24,27 @@ Or from inside a session:
 /plugin install context-central@azamkhanuk
 ```
 
+### On the GitHub Copilot command line
+
+From its release 0.22.0, context-central installs from this marketplace on the Copilot command line too:
+
+```sh
+copilot plugin marketplace add azamkhanuk/claude-plugins
+copilot plugin install context-central@azamkhanuk
+```
+
+Then, once, add to `~/.copilot/settings.json`, so that a release reaches you by itself:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "azamkhanuk": { "source": { "source": "github", "repo": "azamkhanuk/claude-plugins" }, "autoUpdate": true }
+  }
+}
+```
+
+[Its install page](https://github.com/azamkhanuk/context-central/blob/main/docs/install.md#on-the-copilot-command-line) says what Copilot asks you to allow and what has been shown there. custodian has not been tried on Copilot.
+
 ## The plugins
 
 | Plugin | What it does |
@@ -43,6 +64,8 @@ claude plugin update context-central@azamkhanuk
 ```
 
 Auto-update is off by default for a marketplace you add yourself. To turn it on, open `/plugin`, go to Marketplaces, choose `azamkhanuk` and enable auto-update.
+
+On Copilot, `copilot plugin update context-central@azamkhanuk` fetches a release by hand, and the entry above in your own settings turns auto-update on. Copilot takes any change of a plugin's files as an update, whatever its version, so this marketplace names context-central's `release` branch, which only a release moves.
 
 ## Remove
 

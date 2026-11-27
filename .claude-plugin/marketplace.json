@@ -1,11 +1,11 @@
 {
   "name": "azamkhanuk",
-  "description": "Claude Code plugins by Azam Khan.",
+  "description": "Plugins by Azam Khan for Claude Code, one of which installs on the GitHub Copilot command line too.",
   "owner": { "name": "Azam Khan" },
   "plugins": [
     {
       "name": "context-central",
-      "source": { "source": "github", "repo": "azamkhanuk/context-central" },
+      "source": { "source": "github", "repo": "azamkhanuk/context-central", "ref": "release" },
       "description": "One central place for all the context behind your work: a map of plain Markdown notes about your repositories and the work in flight.",
       "homepage": "https://github.com/azamkhanuk/context-central"
     },
