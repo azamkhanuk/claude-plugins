@@ -43,7 +43,7 @@ The first command writes the marketplace into `~/.copilot/settings.json`. Give t
 }
 ```
 
-[Its install page](https://github.com/azamkhanuk/context-central/blob/main/docs/install.md#on-the-copilot-command-line) says what Copilot asks you to allow and what has been shown there. custodian has not been tried on Copilot.
+[Its install page](https://github.com/azamkhanuk/context-central/blob/main/docs/install.md#on-the-copilot-command-line) says what Copilot asks you to allow and what has been shown there. The other plugin listed here has not been tried on Copilot.
 
 ## The plugins
 
