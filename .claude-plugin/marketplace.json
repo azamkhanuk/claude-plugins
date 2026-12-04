@@ -1,6 +1,6 @@
 {
   "name": "azamkhanuk",
-  "description": "Plugins by Azam Khan for Claude Code, one of which installs on the GitHub Copilot command line too.",
+  "description": "Plugins by Azam Khan for Claude Code.",
   "owner": { "name": "Azam Khan" },
   "plugins": [
     {
