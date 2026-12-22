@@ -14,6 +14,7 @@ Then install a plugin by its name:
 
 ```sh
 claude plugin install context-central@azamkhanuk
+claude plugin install pod@azamkhanuk
 claude plugin install custodian@azamkhanuk
 ```
 
@@ -31,9 +32,10 @@ On the GitHub Copilot command line, context-central installs from a marketplace 
 | Plugin | What it does |
 |---|---|
 | [context-central](https://github.com/azamkhanuk/context-central) | Gives all the context behind your work one central place: a map of plain Markdown notes about your repositories and the work in flight |
+| [pod](https://github.com/azamkhanuk/pod) | Runs one piece of work from its ticket to finished local commits in one session, and pushes only when you type `ship`. For macOS |
 | [custodian](https://github.com/azamkhanuk/custodian) | Audits where your Claude Code context sits, and shows what leaks from one client's work into another's, on a page on your own machine |
 
-Each plugin lives in a repository of its own, with its own README, changelog and releases. This repository holds only the list. Neither plugin needs the other.
+Each plugin lives in a repository of its own, with its own README, changelog and releases. This repository holds only the list. pod needs context-central, which is installed with it. The others stand alone.
 
 ## Update
 

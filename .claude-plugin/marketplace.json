@@ -10,6 +10,13 @@
       "homepage": "https://github.com/azamkhanuk/context-central"
     },
     {
+      "name": "pod",
+      "source": { "source": "github", "repo": "azamkhanuk/pod", "ref": "release" },
+      "description": "Runs one piece of work through the context-central steps, from its ticket to finished local commits in one session, and keeps every push for you to ask for. For macOS. Installs context-central with it.",
+      "homepage": "https://github.com/azamkhanuk/pod",
+      "tags": ["context-central"]
+    },
+    {
       "name": "custodian",
       "source": { "source": "github", "repo": "azamkhanuk/custodian" },
       "description": "A read-only audit of where your Claude Code context sits, with a local dashboard. Flags one client's details leaking into another's sessions.",
